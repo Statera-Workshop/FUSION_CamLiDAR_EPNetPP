@@ -1,0 +1,17 @@
+{
+ "name": "fus4_epnet_pp",
+ "group": "P4_FUSION3D",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the wrong-frame reference",
+ "metric": "val mAP (3 classes, centre distance < 1 m)",
+ "value": 0.8368,
+ "chance": 0.0002,
+ "first10_loss": 2.71137,
+ "last10_loss": 0.7775,
+ "gpu_h": 0.12,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-29 11:05",
+ "notes": "EPNet++ (Liu et al. 2022): EPNet with fusion in both directions (points also refine the image features) and a consistency loss between image and point class predictions; class AP [0.948, 0.787, 0.775]; with the image of another frame 0.0309; 10000 steps, batch 8; LiDAR only, same steps 0.8355 [0.932, 0.801, 0.774] (information, not part of the verdict); peak VRAM 2.4 GiB; seed 777"
+}
